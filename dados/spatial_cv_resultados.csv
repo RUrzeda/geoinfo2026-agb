@@ -1,0 +1,13 @@
+protocolo,grupo,n_teste,r2,rmse,mae
+leave_one_biome_out,Amazônia,192,-0.1873,76.77,53.78
+leave_one_biome_out,Cerrado,268,0.0467,37.54,30.78
+leave_one_state_out,Acre,39,-1.201,65.82,54.71
+leave_one_state_out,Amapá,12,-0.0686,120.34,87.97
+leave_one_state_out,Amazonas,22,-0.1329,61.12,47.51
+leave_one_state_out,Goiás,69,0.0444,35.15,25.58
+leave_one_state_out,Maranhão,164,-1.452,50.75,43.78
+leave_one_state_out,Mato Grosso do Sul,39,-0.357,42.35,31.37
+leave_one_state_out,Piauí,8,-3.8439,31.02,24.81
+leave_one_state_out,Roraima,49,-0.3446,77.17,61.34
+leave_one_state_out,São Paulo,6,-0.1448,26.08,23.43
+leave_one_state_out,Tocantins,52,-0.0023,32.46,26.51

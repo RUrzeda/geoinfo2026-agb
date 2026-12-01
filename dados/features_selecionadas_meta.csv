@@ -1,0 +1,40 @@
+feature,n_folds,grupo,in_final_model,in_consensus_3
+canopy_height_eth,5,Estrutura,True,True
+mvh_hunter,5,Estrutura,True,True
+gedi_agbd,5,Estrutura,True,True
+gedi_rh98,5,Estrutura,True,True
+VV_VH,5,SAR C-band,True,True
+elevation,5,Topografia,True,True
+PALSAR_HV,5,SAR L-band,True,True
+CIre,5,Óptico S2,True,True
+VV,5,SAR C-band,True,True
+NDMI,5,Óptico S2,True,True
+PALSAR_HH,5,SAR L-band,True,True
+VH,5,SAR C-band,True,True
+aspect,5,Topografia,True,True
+NDWI,4,Óptico S2,True,True
+B12,4,Óptico S2,True,True
+RVI,4,SAR C-band,True,True
+NDVI,4,Óptico S2,True,True
+gedi_rh75,3,Estrutura,True,True
+B2,3,Óptico S2,True,True
+B3,3,Óptico S2,True,True
+EVI,3,Óptico S2,True,True
+NDRE,3,Óptico S2,True,True
+B5,3,Óptico S2,True,True
+B11,3,Óptico S2,True,True
+B8A,3,Óptico S2,False,True
+slope,3,Topografia,True,True
+BSI,2,Óptico S2,True,False
+B7,2,Óptico S2,True,False
+B6,2,Óptico S2,True,False
+B4,2,Óptico S2,True,False
+SAVI,2,Óptico S2,True,False
+precip_anual,2,Clima,False,False
+NDI45,2,Óptico S2,True,False
+NBR,2,Óptico S2,True,False
+NIRv,2,Óptico S2,True,False
+B8,1,Óptico S2,True,False
+temp_max_media,1,Clima,False,False
+pet_media,1,Clima,False,False
+umidade_solo,0,Clima,False,False

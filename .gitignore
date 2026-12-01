@@ -1,0 +1,15 @@
+# Planilhas brutas do IFN, baixadas por 01_aquisicao_dados.ipynb (~90 MB)
+dados/brutos/
+dados/ckpt_buffers/
+
+# Limites do IBGE, usados por fig02_mapa.py: ver README
+limites/
+
+# Figuras geradas pelos scripts de codigo/figuras/
+/figuras/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/

@@ -1,0 +1,24 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Roberto Urzeda Paiva and Manuel Eduardo Ferreira
+
+The contents of dados/ in this repository, and the figures its scripts
+generate, are licensed under the
+Creative Commons Attribution 4.0 International License. You are free to share
+and adapt the material for any purpose, including commercially, provided you
+give appropriate credit, link to the license and indicate whether changes were
+made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:          https://creativecommons.org/licenses/by/4.0/
+
+Attribution, when using these files, should cite the paper:
+
+  Paiva, R. U.; Ferreira, M. E. Multimodal Analysis and Spatial Generalization
+  for Aboveground Biomass Estimation in Secondary Forests. Brazilian Symposium
+  on Geoinformatics (GEOINFO), 2026.
+
+The tables in dados/ are derived from the Inventario Florestal Nacional
+(IFN-Brasil), Biomass and Carbon Panel, September 2025 edition, published as
+open data by the Servico Florestal Brasileiro (https://dados.florestal.gov.br).
+Please cite that source as well.

@@ -1,0 +1,22 @@
+# Versoes usadas para produzir os resultados publicados (Python 3.10.20).
+numpy==2.2.5
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+xgboost==3.2.0
+shap==0.48.0
+matplotlib==3.10.9
+
+# fig02_mapa.py apenas (mapa das unidades amostrais)
+geopandas==1.1.0
+shapely>=2.0
+
+# fig01_fluxograma.py apenas (conversao SVG -> PDF)
+cairosvg==2.9.1
+
+# passos 02 e 06 apenas (extracao no Google Earth Engine)
+earthengine-api==1.7.30
+
+# os passos 01, 02 e 05 sao notebooks
+jupyter
+openpyxl        # leitura dos .xlsx do IFN

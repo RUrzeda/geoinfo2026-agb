@@ -1,0 +1,28 @@
+analise,recorte,n,r2,rmse,mae,r2_baseline,delta_r2,ic95_inf,ic95_sup,wilcoxon_p,valor,r2_voting,no_recorte_n_minimo
+oof,baseline_linear,460,0.3913,46.11,33.42,,,,,,,,
+oof,voting,460,0.4269,44.74,32.21,,,,,,,,
+fold,fold_1,92,0.431,,,0.4379,-0.0069,,,,,,
+fold,fold_2,92,0.3653,,,0.3206,0.0447,,,,,,
+fold,fold_3,92,0.5669,,,0.4716,0.0954,,,,,,
+fold,fold_4,92,0.4552,,,0.3678,0.0874,,,,,,
+fold,fold_5,92,0.0357,,,0.2095,-0.1738,,,,,,
+pareado,delta_r2_bootstrap,460,,,,,0.0347,-0.0129,0.0795,0.0355,,,
+erro_bioma,Amazônia,192,,,46.0,,,,,,,,
+erro_bioma,Cerrado,268,,,22.4,,,,,,,,
+tendencia,inclinacao_pred_obs,460,,,,,,,,,0.446,,
+vies_faixa,global,460,,,,,,,,,-0.4,,
+vies_faixa,abaixo_25,127,,,,,,,,,-26.8,,
+vies_faixa,acima_200,16,,,,,,,,,108.7,,
+lobo,Amazônia,192,0.239,,,,,,,,,-0.187,
+lobo,Cerrado,268,0.279,,,,,,,,,0.047,
+loso,Acre,39,-0.785,,,,,,,,,-1.201,True
+loso,Amapá,12,-0.046,,,,,,,,,-0.069,False
+loso,Amazonas,22,-0.189,,,,,,,,,-0.133,True
+loso,Goiás,69,0.132,,,,,,,,,0.044,True
+loso,Maranhão,164,-0.692,,,,,,,,,-1.452,True
+loso,Mato Grosso do Sul,39,-0.353,,,,,,,,,-0.357,True
+loso,Piauí,8,0.289,,,,,,,,,-3.844,False
+loso,Roraima,49,-0.22,,,,,,,,,-0.345,True
+loso,São Paulo,6,-0.236,,,,,,,,,-0.145,False
+loso,Tocantins,52,0.156,,,,,,,,,-0.002,True
+loso_resumo,linear_supera_voting_n>=20,7,,,,,,,,,6.0,,

@@ -1,0 +1,13 @@
+experimento,r2_medio,r2_std,n_features
+Estrutura + SAR,0.3665,0.1392,11
+Todos os grupos,0.3614,0.1574,39
+Sem clima,0.3598,0.1586,35
+RFECV selecionadas,0.3566,0.1578,34
+Estrutura + Óptico,0.3303,0.1923,26
+Estrutura apenas,0.3217,0.1659,5
+Sem estrutura,0.2172,0.3236,34
+Óptico S2 apenas,0.1308,0.188,21
+Clima apenas,-0.0239,0.0762,4
+SAR L-band apenas,-0.0934,0.2945,2
+SAR C-band apenas,-0.1001,0.5364,4
+Topografia apenas,-0.1003,0.2219,3
